@@ -17,7 +17,7 @@ const SLIDES = [
   { words: ["TIRUNELVELI"], kicker: "Mizaj opens its branch in Tirunelveli.", img: "sherwani" },
   { words: ["PICTURE", "PERFECT"], kicker: "Suits that suit you perfect. Picture-perfect looks assured, professional stitching guaranteed.", img: "blazer" },
 ];
-const HOLD = 6.5;
+const HOLD = 4;
 
 /** One slide's wordmark. It is drawn twice per slide: dark on the backdrop, and white masked to the model's silhouette. */
 function Words({ words, first }: { words: string[]; first: boolean }) {
